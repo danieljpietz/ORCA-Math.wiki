@@ -48,4 +48,4 @@ Complex<float> c2 = c1;`
 
 ## Unit Tests
 
-[Complex-Tests.cpp](https://github.com/danieljpietz/ORCA-Math/blob/master/Unit%20Tests/Complex-Tests.cpp) provides 100 percent code coverage for version 1.0 of Complex.hpp 
+[Complex-Tests.cpp](https://github.com/danieljpietz/ORCA-Math/blob/master/Unit%20Tests/Complex-Tests.cpp) provides 100 percent code coverage for version 1.0.0a of Complex.hpp 
